@@ -1,0 +1,119 @@
+# ==========================================
+# FinDataFlow - .gitignore
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+junit.xml
+test-results/
+
+# Type checking and linting
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+*.log.*
+npm-debug.log*
+
+# Airflow local runtime files
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+standalone_admin_password.txt
+airflow/logs/
+dags/__pycache__/
+
+# Docker local overrides
+docker-compose.override.yaml
+docker-compose.override.yml
+
+# Local persistent data
+data/
+minio-data/
+clickhouse-data/
+postgres-data/
+volumes/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+*.orig
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated datasets
+*.parquet
+*.arrow
+*.feather
+
+# Local archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Project-specific generated output
+output/
+outputs/
+artifacts/
